@@ -1,7 +1,6 @@
 import { useState, useCallback } from "react";
 
 const STEPS = [
-  { id: "setup", type: "setup" },
   { id: "intro", type: "intro" },
   { id: "ob1", section: "Onboarding", type: "task", tag: "Task 1 of 7", title: "Create your account", prompt: "Open Orbit and sign up for a new account. Go through the process naturally, as if you'd just downloaded the app.", hasStars: false, feedback: "Anything confusing or unexpected during signup?" },
   { id: "ob2", section: "Onboarding", type: "task", tag: "Task 2 of 7", title: "Set up your profile", prompt: "Now set up your profile however feels right to you — name, photo, preferences, whatever the app offers.", hasStars: false, feedback: "Was there anything you expected here that wasn't available?" },
@@ -100,9 +99,9 @@ function StepDot({ done, active, num }) {
 }
 
 export default function OrbitTestFormspree() {
-  const [current, setCurrent] = useState(0);
+  const [current, setCurrent] = useState(1);
   const [answers, setAnswers] = useState({});
-  const [formId, setFormId] = useState("");
+  const [formId, setFormId] = useState("xbdeoejp");
   const [submitting, setSubmitting] = useState(false);
   const [submitErr, setSubmitErr] = useState("");
   const [setupStep, setSetupStep] = useState(1);
